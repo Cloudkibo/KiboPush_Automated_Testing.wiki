@@ -6,10 +6,10 @@
         <br>This modules covers the detailed implementation of the functions being used to carry out the test cases.
             <br>  
             <br> This modules provides an High level API to selenium way of interacting with the browser.
-            <br> The functions are general enough to accomodate an array of usage (
-            <a href="#-click_on">click_on</a>("String")),
-            <br> or sometimes designed for a specifc need, to cater a single purpose ( 
-            <a href="#-gallery_next">gallery_next</a>() )
+            <br> The functions are general enough to accomodate an array of usage e.g (
+            <a href="#-click_on"> click_on</a>),
+            <br> or sometimes designed for a specifc need, to cater a single purpose ( e.g. 
+            <a href="#-gallery_next">gallery_next</a> )
             <br>  
             <br> The purpose and usage of functions are defined.
         <br>
